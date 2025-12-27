@@ -1,0 +1,21 @@
+name: "Lowercase"
+description: "Convert text to lowercase"
+flags:
+  - name: "maxLines"
+    type: "number"
+    label: "Max Lines"
+    description: "Maximum number of lines to process"
+    required: false
+    default: null
+  - name: "ignoreCase"
+    type: "boolean"
+    label: "Ignore Case"
+    description: "Ignore case sensitivity"
+    required: false
+    default: false
+  - name: "trimLines"
+    type: "boolean"
+    label: "Trim Lines"
+    description: "Remove whitespace from line ends"
+    required: false
+    default: false

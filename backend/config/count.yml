@@ -1,0 +1,33 @@
+name: "Count"
+description: "Count words and characters in the text"
+flags:
+  - name: "maxLines"
+    type: "number"
+    label: "Max Lines"
+    description: "Maximum number of lines to process"
+    required: false
+    default: null
+  - name: "countWords"
+    type: "boolean"
+    label: "Count Words"
+    description: "Include word count in output"
+    required: false
+    default: true
+  - name: "countChars"
+    type: "boolean"
+    label: "Count Characters"
+    description: "Include character count in output"
+    required: false
+    default: true
+  - name: "countLines"
+    type: "boolean"
+    label: "Count Lines"
+    description: "Include line count in output"
+    required: false
+    default: true
+  - name: "ignoreWhitespace"
+    type: "boolean"
+    label: "Ignore Whitespace"
+    description: "Exclude whitespace characters from count"
+    required: false
+    default: false
